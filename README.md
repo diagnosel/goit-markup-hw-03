@@ -1,3 +1,3 @@
-# goit-markup-hw-02
+# goit-markup-hw-03
 
-Homework 2. HTML and CSS markup for the WebStudio page.
+Homework 3. Block model and Flexbox layout for the WebStudio page.
